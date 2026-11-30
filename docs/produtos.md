@@ -1,10 +1,10 @@
 # Produtos da IST
 
-Os sites de documentação individuais estão em preparação. Os repositórios abaixo são **nomes planejados**, não links ativos.
+A documentação pública dos produtos da IST é disponibilizada progressivamente. Os links ativos estão identificados abaixo.
 
-| Produto | Documentação planejada | Situação |
+| Produto | Documentação | Situação |
 | --- | --- | --- |
-| HDI Analytics | `hdi-analytics-docs` | Em preparação |
+| HDI Analytics | [Acessar documentação](https://info-service-technology.github.io/hdi-analytics-docs/) | Disponível |
 | HDI-PEP | `hdi-pep-docs` | Em preparação |
 | Cuida+ | `cuidaplus-docs` | Em preparação |
 | MDGEST | `mdgest-docs` | Em preparação |
