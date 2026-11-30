@@ -13,4 +13,4 @@ Este é o ponto de entrada para a documentação pública dos produtos da IST. C
 - **Segurança:** informações sensíveis, credenciais e procedimentos operacionais internos não são publicados.
 - **Atualização controlada:** a publicação da documentação não altera os pipelines das aplicações.
 
-> Este portal está em preparação. Os sites individuais serão vinculados após sua publicação.
+> A documentação do HDI Analytics já está disponível. Os demais produtos serão vinculados conforme suas publicações.
